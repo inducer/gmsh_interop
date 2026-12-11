@@ -69,18 +69,18 @@ extend-select = [
 ]
 extend-ignore = [
     "complex-structure",
-    "f-string",
     "missing-whitespace-around-arithmetic-operator",
     "module-import-not-at-top-of-file",
     "multiple-spaces-after-comma",
     "printf-string-formatting",
-    "pytest-parameter-with-default-argument",
+    "pytest-parameter-with-default-value",
+    "str-format",
     "tab-after-comma",
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"test/test_*.py" = ["exec-builtin"]
-"doc/conf.py" = ["exec-builtin", "call-datetime-today"]
+"test/test_*.py" = ["exec"]
+"doc/conf.py" = ["exec", "call-datetime-today"]
 
 [tool.ruff.lint.flake8-quotes]
 inline-quotes = "double"
