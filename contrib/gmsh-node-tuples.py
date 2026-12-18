@@ -192,7 +192,7 @@ def generate_node_tuples(filename: str | None, *, overwrite: bool = False) -> in
     if filename is None:
         print(txt)
     else:
-        with open(filename, "w") as fd:
+        with open(filename, "w", encoding="utf-8") as fd:
             fd.write(txt)
 
     return 0

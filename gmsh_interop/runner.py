@@ -258,7 +258,7 @@ class GmshRunner:
             if isinstance(self.source, ScriptSource):
                 source_file_name = join(
                         working_dir, "temp."+self.source.extension)
-                with open(source_file_name, "w") as source_file:
+                with open(source_file_name, "w", encoding="utf-8") as source_file:
                     source_file.write(self.source.source)
 
             elif isinstance(self.source, FileSource):
@@ -269,7 +269,7 @@ class GmshRunner:
             elif isinstance(self.source, ScriptWithFilesSource):
                 source_file_name = join(
                         working_dir, self.source.source_name)
-                with open(source_file_name, "w") as source_file:
+                with open(source_file_name, "w", encoding="utf-8") as source_file:
                     source_file.write(self.source.source)
 
                 from os.path import basename
@@ -372,7 +372,7 @@ class GmshRunner:
             else:
                 output_file_path = tmp_output_file_path
 
-            self.output_file = open(output_file_path)
+            self.output_file = open(output_file_path, encoding="utf-8")
 
             if self.save_tmp_files_in:
                 import errno
