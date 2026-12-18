@@ -579,7 +579,7 @@ def read_gmsh(
     :param force_dimension: if not None, truncate point coordinates to
         this many dimensions.
     """
-    with open(filename) as mesh_file:
+    with open(filename, encoding="utf-8") as mesh_file:
         parse_gmsh(receiver, mesh_file, force_dimension=force_dimension)
 
 
